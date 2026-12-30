@@ -406,5 +406,14 @@ gunicorn -w 4 -b 0.0.0.0:5000 app:app
 
 ## 👨‍💻 Автор
 
+Eldar Mursalimov
+
+GitHub: https://github.com/FL1CKE
+
+## Contributing
+
+Suggestions, bug reports and improvements are welcome.
+Feel free to open an issue or submit a pull request.
+
 Создано на базе оригинального AL ChatBot (CustomTkinter)
 Портировано на Flask + JavaScript + SQLite
